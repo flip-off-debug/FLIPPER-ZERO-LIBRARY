@@ -1,2 +1,8 @@
 # FLIPPER-ZERO-LIBRARY
-codes for flipper zero
+Scripts for Flipper Zero
+-Infared
+-Sub-GHZ
+-NFC
+-RFID
+-BadUSB
+
