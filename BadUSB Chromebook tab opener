@@ -1,0 +1,8 @@
+REM Chromebook tab opener
+REM copy and paste below as much time as you want
+DELAY 3000
+
+CTRL T
+DELAY 50
+CTRL T
+DELAY 50
